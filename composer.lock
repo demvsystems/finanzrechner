@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "edadca74b8936bfd136253dcce65cda8",
+    "content-hash": "734d69562fc3fc04bd1294ae9587d9a9",
     "packages": [
         {
             "name": "demvsystems/werte",
